@@ -38,7 +38,7 @@ pip install numpy pandas matplotlib scikit-learn tensorflow
 
 ## How to Run
 
-1. Place `mnist_train.csv` and `mnist_test.csv` in the same directory as the notebook.
+1. Download Datasets from https://www.kaggle.com/datasets/oddrationale/mnist-in-csv/data
 2. Open `digit_prediction.ipynb` in Jupyter or Google Colab.
 3. Run all cells from top to bottom.
 
